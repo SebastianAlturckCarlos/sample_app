@@ -159,3 +159,22 @@ CFE_Status_t SAMPLE_APP_DisplayParamCmd(const SAMPLE_APP_DisplayParamCmd_t *Msg)
 
     return CFE_SUCCESS;
 }
+
+
+/* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * **/
+/*                                                                            */
+/* Set attitude command - receives yaw, pitch, roll in centi-degrees          */
+/*                                                                            */
+/* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * **/
+CFE_Status_t SAMPLE_APP_SetAttitudeCmd(const SAMPLE_APP_SetAttitudeCmd_t *Msg)
+{
+    SAMPLE_APP_Data.CmdCounter++;
+
+    CFE_EVS_SendEvent(SAMPLE_APP_VALUE_INF_EID, CFE_EVS_EventType_INFORMATION,
+                      "SAMPLE_APP: SET_ATTITUDE Yaw=%d, Pitch=%d, Roll=%d (centi-deg)",
+                      (int)Msg->Payload.YawCdeg,
+                      (int)Msg->Payload.PitchCdeg,
+                      (int)Msg->Payload.RollCdeg);
+
+    return CFE_SUCCESS;
+}

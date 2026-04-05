@@ -40,6 +40,7 @@ enum SAMPLE_APP_FunctionCode_
     SAMPLE_APP_FunctionCode_RESET_COUNTERS = 1,
     SAMPLE_APP_FunctionCode_PROCESS        = 2,
     SAMPLE_APP_FunctionCode_DISPLAY_PARAM  = 3,
+    SAMPLE_APP_FunctionCode_SET_ATTITUDE   = 4,
 };
 
 #endif

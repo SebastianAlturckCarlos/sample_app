@@ -66,6 +66,13 @@ typedef struct
     SAMPLE_APP_DisplayParam_Payload_t Payload;
 } SAMPLE_APP_DisplayParamCmd_t;
 
+typedef struct
+{
+    CFE_MSG_CommandHeader_t          CommandHeader;
+    SAMPLE_APP_SetAttitude_Payload_t Payload;
+} SAMPLE_APP_SetAttitudeCmd_t;
+
+
 /*************************************************************************/
 /*
 ** Type definition (Sample App housekeeping)

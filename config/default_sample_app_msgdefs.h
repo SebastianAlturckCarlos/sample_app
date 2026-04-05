@@ -33,6 +33,13 @@ typedef struct SAMPLE_APP_DisplayParam_Payload
     int16  ValI16;                                    /**< 16 bit signed integer value */
     char   ValStr[SAMPLE_APP_MISSION_STRING_VAL_LEN]; /**< An example string */
 } SAMPLE_APP_DisplayParam_Payload_t;
+typedef struct SAMPLE_APP_SetAttitude_Payload
+{
+    int16 YawCdeg;    /**< Yaw in centi-degrees */
+    int16 PitchCdeg;  /**< Pitch in centi-degrees */
+    int16 RollCdeg;   /**< Roll in centi-degrees */
+} SAMPLE_APP_SetAttitude_Payload_t;
+
 
 /*************************************************************************/
 /*
